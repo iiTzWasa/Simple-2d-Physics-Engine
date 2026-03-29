@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ZiUhg6gDNjQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\milet\\Projects\\Ucenje\\CSHARPU\\PhysicsEngine\\PhysicsEngine.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\milet\\.nuget\\packages\\raylib-cs\\7.0.2\\raylib-cs.7.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
